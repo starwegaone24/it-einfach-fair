@@ -16,19 +16,25 @@ const SkillsList = () => {
   const [openItem, setOpenItem] = useState<string | null>(null);
 
   const skills = {
-    "Web Development": [
-      "Single Page Applications (SPAs)",
-      "Landing pages and business websites",
-      "Portfolio websites",
+    "Prozessberatung": [
+      "Prozesse standardisieren",
+      "Software & Schnittstellen ",
+      "Vereinfachung & Monitoring",
     ],
-    "Mobile Development": [
-      "Mobile-friendly web apps",
-      "React Native mobile apps",
+    "Dokumentenmanagement": [
+      "Belege: Ablage & Struktur",
+      "Das papierlose Büro",
+      "Rechtssichere Archivierung & Zugriff",
     ],
-    "UI/UX Design & Prototyping": [
-      "UI design with Figma & Canva",
-      "UX research & improvements",
-      "Prototyping for websites & mobile apps",
+    "Datensicherung": [
+      "Regelmäßige Backups",
+      "Mehrfachkopien an getrennten Orten",
+      "Wiederherstellung im Notfall",
+    ],
+    "Automatisierung": [
+      "Elektronische Rechnungen",
+      "Makroprogrammierung",
+      "Datentransfer zwischen Systemen",
     ],
   };
 
@@ -39,7 +45,7 @@ const SkillsList = () => {
   return (
     <div className="text-left pt-3 md:pt-9">
       <h3 className="text-[var(--white)] text-3xl md:text-4xl font-semibold md:mb-6">
-        What I do?
+        Was mache ich?
       </h3>
       <ul className="space-y-4 mt-4 text-lg">
         {Object.entries(skills).map(([category, items]) => (
