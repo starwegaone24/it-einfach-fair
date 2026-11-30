@@ -1,18 +1,12 @@
 <section id="contact" class="w-full py-12 border-t border-[#ffffff10]">
   <div class="max-w-5xl mx-auto">
-    <h2 class="text-lg text-[var(--sec)] mb-2 shiny-sec">Let's talk</h2>
-    <h3 class="text-4xl md:text-5xl font-medium text-[var(--white)] mb-6">
-      Contact
-    </h3>
+    <h3 class="text-4xl md:text-5xl font-medium text-[var(--white)] mb-6"> Kontakt </h3>
     <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
       <div class="text-[var(--white-icon)]">
-        <p class="mb-4">
-          Have a question or a project in mind? Feel free to reach out.
-        </p>
+        <p class="mb-4">Haben Sie eine Frage oder Idee für ein Projekt im Kopf? Sprechen Sie mich gern an.</p>
         <div class="flex items-center gap-2">
-          <span>Location:</span>
-          <span class="text-[var(--white)]">Your country</span>
         </div>
+        <header></header>
       </div>
 
       <div>
@@ -38,7 +32,7 @@
           />
           <textarea
             name="message"
-            placeholder="Message"
+            placeholder="Nachricht"
             rows="6"
             required
             class="px-4 py-2 bg-[#1414149c] text-[var(--white)] border border-[var(--white-icon-tr)] rounded-lg focus:outline-none focus:ring-2 focus:ring-[var(--sec)] resize-none"
@@ -47,14 +41,14 @@
             type="submit"
             class="px-4 py-2 bg-[var(--white-icon-tr)] text-[var(--white)] rounded-lg opacity-60 transition-opacity border border-[var(--white-icon-tr)] hover:opacity-100 hover:bg-[var(--white-icon-tr)]"
           >
-            Submit
+            Senden
           </button>
         </form>
         <div
           id="form-message"
           class="hidden justify-center items-center mt-4 text-[var(--white)] text-lg"
         >
-          ✅ Thank you for your message!
+          ✅ Vielen Dank für Ihre Nachricht!
         </div>
       </div>
     </div>
@@ -65,7 +59,7 @@
   const form = document.getElementById("contact-form");
   const formMessage = document.getElementById("form-message");
 
-  form.addEventListener("submit", async (e) => {
+  form.addEventListener("senden", async (e) => {
     e.preventDefault();
     const formData = new FormData(form);
 
